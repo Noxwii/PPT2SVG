@@ -1,0 +1,12 @@
+{
+    "version": 1,
+
+    "output_to_input_folder": false,
+    "open_output_folder": false,
+    "output_folder_name": "svg",
+    "svg_name": "Figure.",
+    "output_path": "",
+
+    "crop_svg": true,
+    "crop_margin": 0
+}
